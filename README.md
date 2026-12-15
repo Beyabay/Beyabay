@@ -1,9 +1,9 @@
 <a href="https://badi.moe"><img src="assets/banner.webp" width="100%" alt="mustafa.badi, in serif lettering over a pixel-art meadow at night: a moonlit lake, a mage's tower with a lit window, snowy mountains, and a blue-green wayfire in the flowers"></a>
 
 <p align="center">
- <a href="https://badi.moe"><img src="https://img.shields.io/badge/badi.moe-sign_the_ledger-5ff0d6?style=flat-square&labelColor=060c20" alt="badi.moe"></a>
- <a href="https://www.linkedin.com/in/mustafabadi"><img src="https://img.shields.io/badge/linkedin-mustafabadi-d4e6ec?style=flat-square&labelColor=060c20" alt="LinkedIn"></a>
- <img src="https://img.shields.io/badge/timezone-UTC%2B2-ffc46a?style=flat-square&labelColor=060c20" alt="Timezone UTC+2">
+<a href="https://badi.moe"><img src="assets/btn-badi.png" height="40" alt="badi.moe"></a>&nbsp;
+<a href="https://www.linkedin.com/in/mustafabadi"><img src="assets/btn-linkedin.png" height="40" alt="LinkedIn"></a>&nbsp;
+<img src="assets/btn-time.png" height="40" alt="Tripoli, UTC+2">
 </p>
 
 <table>
@@ -25,6 +25,10 @@ I build products end to end: web, mobile, payments, the ERP glue in between, and
 
 SilverPalace, League addict, and too much caffeine and Monster cans.
 
+### `~/stack`
+
+<img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,cs,dotnet,postgres,python,go,flutter,cloudflare,docker,linux&theme=dark&perline=7" alt="TypeScript, Next.js, React, Tailwind, Node.js, C#, .NET, PostgreSQL, Python, Go, Flutter, Cloudflare, Docker, Linux">
+
 </td>
 <td width="44%" valign="top" align="center">
 
@@ -32,14 +36,12 @@ SilverPalace, League addict, and too much caffeine and Monster cans.
 
 <sub>live from discord</sub>
 
+<a href="https://badi.moe"><img src="assets/tower.webp" width="100%" alt="The mage's tower on its island in the lake, lamp lit, beside a crescent moon, with the wayfire burning in the meadow below"></a>
+
+<sub>the tower lamp on badi.moe follows my discord status</sub>
+
 </td>
 </tr>
 </table>
-
-### `~/stack`
-
-<p>
- <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,cs,dotnet,postgres,python,go,flutter,cloudflare,docker,linux&theme=dark&perline=14" alt="TypeScript, Next.js, React, Tailwind, Node.js, C#, .NET, PostgreSQL, Python, Go, Flutter, Cloudflare, Docker, Linux">
-</p>
 
 <p align="center"><a href="https://badi.moe"><sub>the wayfire's lit. come sign the ledger at badi.moe</sub></a></p>
