@@ -17,8 +17,8 @@ I build products end to end, out of Tripoli: web, mobile, payments, the ERP glue
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-ii-light.png"><img src="assets/h-ii-dark.png" height="32" alt="II. Roads I've built"></picture>
 
 - **[Spectra](https://spectra.solar)**: one of the main engineers on the AI-native construction management platform for solar EPCs, one system from sale to PTO.
-- **[A-Stay](https://astay.ly)**: stays and events booking in Libya, web and mobile.
-- **A-Market**: an online marketplace, from vendor onboarding to payments.
+- **[A-Stay](https://astay.ly)**: project manager and one of the engineers on the stays and events booking platform for Libya, web and mobile.
+- **A-Market**: project manager and one of the engineers on the online marketplace, one system from vendor onboarding to payments.
 - **[badi.moe](https://badi.moe)**: my corner of the internet. A traveller's journal by a moonlit lake, where visitors drift by as little lights and sign the ledger at the wayfire.
 
 <picture><source media="(prefers-color-scheme: light)" srcset="assets/h-iii-light.png"><img src="assets/h-iii-dark.png" height="32" alt="III. What's in the pack"></picture>
