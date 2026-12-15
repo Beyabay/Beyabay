@@ -10,22 +10,22 @@
 <tr>
 <td width="56%" valign="top">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-i-light.png"><img src="assets/h-i-dark.png" height="26" alt="I. The traveller"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-i-light.png"><img src="assets/h-i-dark.png" height="32" alt="I. The traveller"></picture>
 
 I build products end to end, out of Tripoli: web, mobile, payments, the ERP glue in between, and the teams that ship all of it.
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-ii-light.png"><img src="assets/h-ii-dark.png" height="26" alt="II. Roads I've built"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-ii-light.png"><img src="assets/h-ii-dark.png" height="32" alt="II. Roads I've built"></picture>
 
 - **[Spectra](https://spectra.solar)**: one of the main engineers on the AI-native construction management platform for solar EPCs, one system from sale to PTO.
 - **[A-Stay](https://astay.ly)**: stays and events booking in Libya, web and mobile.
 - **A-Market**: an online marketplace, from vendor onboarding to payments.
 - **[badi.moe](https://badi.moe)**: my corner of the internet. A traveller's journal by a moonlit lake, where visitors drift by as little lights and sign the ledger at the wayfire.
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-iii-light.png"><img src="assets/h-iii-dark.png" height="26" alt="III. What's in the pack"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-iii-light.png"><img src="assets/h-iii-dark.png" height="32" alt="III. What's in the pack"></picture>
 
 <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,cs,dotnet,postgres,python,go,flutter,cloudflare,docker,linux&theme=dark&perline=7" alt="TypeScript, Next.js, React, Tailwind, Node.js, C#, .NET, PostgreSQL, Python, Go, Flutter, Cloudflare, Docker, Linux">
 
-<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-iv-light.png"><img src="assets/h-iv-dark.png" height="26" alt="IV. By the fire"></picture>
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-iv-light.png"><img src="assets/h-iv-dark.png" height="32" alt="IV. By the fire"></picture>
 
 SilverPalace, League addict, and too much caffeine and Monster cans.
 
