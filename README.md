@@ -10,35 +10,29 @@
 <tr>
 <td width="56%" valign="top">
 
-### `~/whoami`
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-i-light.png"><img src="assets/h-i-dark.png" height="26" alt="I. The traveller"></picture>
 
-I build products end to end: web, mobile, payments, the ERP glue in between, and the teams that ship all of it.
+I build products end to end, out of Tripoli: web, mobile, payments, the ERP glue in between, and the teams that ship all of it.
 
-### `~/work`
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-ii-light.png"><img src="assets/h-ii-dark.png" height="26" alt="II. Roads I've built"></picture>
 
 - **[Spectra](https://spectra.solar)**: one of the main engineers on the AI-native construction management platform for solar EPCs, one system from sale to PTO.
 - **[A-Stay](https://astay.ly)**: stays and events booking in Libya, web and mobile.
 - **A-Market**: an online marketplace, from vendor onboarding to payments.
-- **[badi.moe](https://badi.moe)**: my corner of the internet. A  traveller's journal by a moonlit lake, where visitors drift by as little lights and sign the ledger at the wayfire.
+- **[badi.moe](https://badi.moe)**: my corner of the internet. A traveller's journal by a moonlit lake, where visitors drift by as little lights and sign the ledger at the wayfire.
 
-### `~/off-hours`
-
-SilverPalace, League addict, and too much caffeine and Monster cans.
-
-### `~/stack`
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-iii-light.png"><img src="assets/h-iii-dark.png" height="26" alt="III. What's in the pack"></picture>
 
 <img src="https://skillicons.dev/icons?i=ts,nextjs,react,tailwind,nodejs,cs,dotnet,postgres,python,go,flutter,cloudflare,docker,linux&theme=dark&perline=7" alt="TypeScript, Next.js, React, Tailwind, Node.js, C#, .NET, PostgreSQL, Python, Go, Flutter, Cloudflare, Docker, Linux">
+
+<picture><source media="(prefers-color-scheme: light)" srcset="assets/h-iv-light.png"><img src="assets/h-iv-dark.png" height="26" alt="IV. By the fire"></picture>
+
+SilverPalace, League addict, and too much caffeine and Monster cans.
 
 </td>
 <td width="44%" valign="top" align="center">
 
-<a href="https://badi.moe"><img src="https://lanyard.cnrad.dev/api/191752689644732425?theme=dark&bg=060c20&borderRadius=8px&idleMessage=probably%20by%20the%20wayfire" width="100%" alt="My live Discord status"></a>
-
-<sub>live from discord</sub>
-
-<a href="https://badi.moe"><img src="assets/tower.webp" width="100%" alt="The mage's tower on its island in the lake, lamp lit, beside a crescent moon, with the wayfire burning in the meadow below"></a>
-
-<sub>the tower lamp on badi.moe follows my discord status</sub>
+<a href="https://badi.moe"><img src="https://badi.moe/api/card.svg" width="100%" alt="Live from the tower on badi.moe: whether my lamp is lit, what I'm up to right now, and how many wayfarers have signed the ledger"></a>
 
 </td>
 </tr>
